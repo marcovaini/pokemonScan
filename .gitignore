@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.expo/
+.idea/
+.vscode/
+*.log
+*.tmp
+*.sqlite
+*.db
+*.bak
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "PokemonScan",
+    "slug": "pokemonscan",
+    "scheme": "pokemonscan",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-camera"
+    ]
+  }
+}
